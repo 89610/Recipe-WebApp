@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="recipe.css">
+</head>
+<body>
+
+    <!-- Theme Toggle Button -->
+  <div class="theme-toggle" onclick="toggleTheme()">
+    <span id="theme-icon">🌙</span>
+  </div>
+
+<!-- Sidebar -->
+<div class="sidebar" id="sidebar">
+    <h3>Menu</h3>
+    <a href="recipe.html">Home</a>
+    <a href="#">Saved Recipe</a>
+    <a href="#">Theme</a>
+    <a href="#">Health & Fitness Food</a>
+    <a href="login.html">Logout</a>
+
+    
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>Recipe Finder</h1>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" class="srch" id="searchInput" placeholder="Search recipe...">
+        <button onclick="searchRecipe()">Search</button>
+    </div>
+
+    <button class="random-btn" onclick="randomRecipe()">Random Recipe</button>
+
+    <p class="info-text">Search for a recipe or get a random recipe!</p>
+
+    <!-- Recipe Results -->
+    <div class="recipe-container" id="recipeContainer"></div>
+</div>
+
+<!-- Recipe Details Modal -->
+<div class="modal" id="recipeModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+
+        <h2 id="modalTitle"></h2>
+        <img id="modalImage">
+
+        <div class="lang-buttons">
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('ta')">தமிழ்</button>
+        </div>
+
+        <p id="modalInstructions"></p>
+
+        <iframe id="modalVideo" frameborder="0" allowfullscreen></iframe>
+    </div>
+</div>
+
+<script src="recipe.js"></script>
+</body>
+</html>
+

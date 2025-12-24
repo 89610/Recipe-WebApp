@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* body { */
+    /* background-color:coral; */
+    
+/* } */
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #222;
+    color: white;
+    position: fixed;
+    left: -250px;
+    top: 0;
+    padding: 20px;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+/* Main */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hamburger {
+    font-size: 24px;
+    cursor: pointer;
+    /* position-anchor: inherit; */
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    margin-top: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    /* border-radius: 20px 0 0 20px; */
+    border: 1px solid #ccc; 
+    border-radius: 12px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    border: none;
+    background:#6495ed;
+    color: white;
+    /* border-radius: 0 20px 20px 0; */
+    /* border-radius: 0.2rem; */
+    
+    cursor: pointer;
+}
+
+
+/* #searchInput{
+    border-radius: 2rem;
+} */
+
+.random-btn {
+    margin: 15px auto;
+    display: block;
+    padding: 10px 20px;
+    background:#1e90ff;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.info-text {
+    text-align: center;
+    margin: 15px 0;
+}
+
+/* Recipes */
+.recipe-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.recipe-card img {
+    width: 100%;
+}
+
+.recipe-card h4 {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 2000;
+}
+
+.modal-content {
+    background: white;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-content img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.lang-buttons {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.lang-buttons button {
+    margin: 5px;
+    padding: 6px 15px;
+    border: none;
+    background: #ff9800;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+iframe {
+    width: 100%;
+    height: 315px;
+    margin-top: 15px;
+}
+
+/* Media Query */
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        border-radius: 20px;
+        margin: 5px 0;
+    }
+}
+
+/* Default Light Theme */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #222;
+  --card-bg: #f4f4f4;
+}
+
+/* Dark Theme */
+.dark-theme {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --card-bg: #1e1e1e;
+}
+
+/* Apply Variables */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+  padding: 20px;
+}
+
+/* Toggle Button */
+.theme-toggle {
+  position: fixed;
+  margin-top: 400px;
+  left: 5px;
+  /* background: var(--card-bg); */
+  /* border-radius: 50%; */
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 22px;
+  /* box-shadow: 0 0 10px rgba(0,0,0,0.2); */
+}
+
+/* Example card */
+.card {
+  background: var(--card-bg);
+  padding: 15px;
+  border-radius: 8px;
+}
+
